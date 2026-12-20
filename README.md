@@ -11,7 +11,7 @@
 ![Oracle SQL](https://img.shields.io/badge/Oracle-SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-[✨ Features](#-features) • [⚙️ How It Works](#️-how-it-works) • [🚀 Getting Started](#-getting-started) • [🏗️ Architecture](#️-architecture) • [📈 Roadmap](#-roadmap)
+[✨ Features](#-features) • [⚙️ How It Works](#️-how-it-works) • [🚀 Getting Started](#-getting-started) • [🏗️ Architecture](#️-architecture)
 
 </div>
 
