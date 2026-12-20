@@ -15,8 +15,6 @@
 
 </div>
 
----
-
 ## 📖 Overview
 
 **DataGenerator** is a C++/Qt desktop application designed to simplify the creation of test datasets for relational databases.
@@ -27,8 +25,6 @@ The application provides a graphical interface for configuring generation rules,
 
 > 💡 **Project background**  
 > Originally developed as a computer science school project, DataGenerator demonstrates practical skills in C++ programming, Qt desktop development, object-oriented design, SQL parsing and relational data modelling.
-
----
 
 ## ✨ Features
 
@@ -77,8 +73,6 @@ Generated records can be exported as SQL `INSERT` statements:
 
 The export process also distinguishes numerical values from quoted text fields.
 
----
-
 ## 🖥️ Screenshots
 
 📸 [Browse application screenshots](https://github.com/M-Sabia/DataGenerator/tree/master/screenshots)
@@ -86,8 +80,6 @@ The export process also distinguishes numerical values from quoted text fields.
 ![DataGenerator - screenshot](screenshots/data_generator.png)
 
 The interface covers SQL schema selection, table and column inspection, generation configuration, foreign-key selection, custom list management and SQL export.
-
----
 
 ## ⚙️ How It Works
 
@@ -110,8 +102,6 @@ Choose the number of rows to generate. The application creates values according 
 ### 5️⃣ Export the SQL Script
 
 Select Oracle or MySQL and export the generated `INSERT` statements for review and execution in a test database.
-
----
 
 ## 🏗️ Architecture
 
@@ -150,8 +140,6 @@ The application uses an object-oriented design with distinct components for data
 | `Liste/` | Reusable value lists |
 | `screenshots/` | Application screenshots |
 
----
-
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
@@ -165,8 +153,6 @@ The application uses an object-oriented design with distinct components for data
 | 🐬 **MySQL** | MySQL-compatible SQL export |
 
 **Development tools:** Qt Creator, Git and GitHub.
-
----
 
 ## 🚀 Getting Started
 
@@ -194,8 +180,6 @@ cd DataGenerator
 
 > ⚠️ **Important:** Keep the `Liste` directory accessible from the application's working directory so predefined data lists can be loaded.
 
----
-
 ## 📚 Usage
 
 1. 📂 **Load** an SQL schema.
@@ -207,8 +191,6 @@ cd DataGenerator
 7. 💾 **Export** the SQL script.
 8. 🗄️ **Execute** the script in your test environment.
 
----
-
 ## 🎯 Use Cases
 
 | Use case | Benefit |
@@ -219,8 +201,6 @@ cd DataGenerator
 | 📊 Demonstrations | Prepare populated databases for demonstrations |
 | 🔍 SQL experimentation | Generate records for query testing |
 | 🗃️ Database prototyping | Populate new relational structures |
-
----
 
 ## 💡 Skills Demonstrated
 
@@ -252,8 +232,6 @@ cd DataGenerator
 - Handling dependencies between relational entities
 - Generating coherent datasets
 - Designing a configurable desktop workflow
-
----
 
 ## 👨‍💻 Author
 
